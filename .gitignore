@@ -1,0 +1,20 @@
+# Build outputs
+build/
+*.o
+*.so
+*.a
+rw_pingpong
+kv_bench
+core_test
+mem_ladder
+alloc_matrix
+e2e_direct
+
+# Benchmark outputs
+*.jsonl
+*.out
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
